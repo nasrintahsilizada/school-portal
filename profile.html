@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Student Profile</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="profile.html">Profile</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="profile">
+    <img src="images/n.jpg" alt="Student Photo" width="150px" height="150px">
+    <h2>Darya talash</h2>
+    <p>Age: 16</p>
+    <p>Grade: 10</p>
+
+    <h3>Status: <span id="status">Active</span></h3>
+    <input type="text" id="statusInput" placeholder="Enter new status">
+    <button id="updateStatus">Update Status</button>
+
+    <div class="contact-info">
+      <h3>Contact Info</h3>
+      <p id="contactDisplay"></p>
+      <button id="showEmail">Show Email</button>
+      <button id="showPhone">Show Phone</button>
+      <button id="hideContact">Hide Info</button>
+    </div>
+  </main>
+</body>
+</html>
